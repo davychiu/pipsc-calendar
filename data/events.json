@@ -120714,6 +120714,37 @@
   "frLink": "https://pipsc.ca/fr/events/bc-yuk-regional-executive-meeting-8/",
   "scrapedAt": "2026-11-12T22:44:42.572Z"
  },
+ "87734": {
+  "id": 87734,
+  "slug": "event-is-full-ottawa-south-branch-presents-avengers-doomsday-movie-with-info-session-event-sunday-december-20-2026",
+  "link": "https://pipsc.ca/events/event-is-full-ottawa-south-branch-presents-avengers-doomsday-movie-with-info-session-event-sunday-december-20-2026/",
+  "title": "EVENT IS FULL!! Ottawa South Branch Presents: Avengers: Doomsday Movie with Info-session Event –   Sunday December 20, 2026",
+  "published": "2026-11-29T22:20:59",
+  "modified": "2026-11-29T22:24:55",
+  "taxonomies": {
+   "region": [
+    92,
+    389
+   ],
+   "group": [],
+   "employer": [],
+   "chapter": []
+  },
+  "startDate": "2026-12-20",
+  "endDate": "2026-12-20",
+  "startTime": "20:00",
+  "endTime": "23:00",
+  "tzLabel": "ET",
+  "raw": "December 20, 2026 - December 20, 2026 | 8:00 PM - 11:00 PM (ET)",
+  "location": [],
+  "description": "The Ottawa South Branch proudly invites OSB members and 1 guest to register for a screening of The Avengers on Sunday morning Dec 20. Seating is limited, and you will be notified with the status of your registration. * Please note that participants’ mileage, parking, and other claims cannot be made to PIPSC for this event. When: Sunday December 20, 2026, at 8:00 am. Where: Landmark Cinemas 24 Kanata – 801 Kanata Avenue, Kanata, ON K2T 1E7 You belong to the Ottawa South Branch if your place of work is located in the NCR bounded East of the Rideau River, South of Highway 417 and extending to Eastern Boundary of NCR (Not DND, HC) Registration: Registration-Link In Solidarity, Ottawa South Branch Executives EVENT IS FULL!!",
+  "links": {
+   "National Capital Region (including foreign)": "https://pipsc.ca/region/national-capital-region-including-foreign-en/",
+   "Ottawa South, NCR": "https://pipsc.ca/region/ncr-ottawa-south-ncr-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/la-section-dottawa-sud-presente-le-film-avengers-doomsday-avec-une-seance-dinformation-le-dimanche-20-decembre-2026/",
+  "scrapedAt": "2026-11-29T23:08:21.406Z"
+ },
  "87749": {
   "id": 87749,
   "slug": "pipsc-cp-gatineau-cp-ottawa-movie-night-2026",
