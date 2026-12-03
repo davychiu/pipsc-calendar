@@ -4144,5 +4144,34 @@
   "description": "Published November 9, 2026 | Last updated 3 weeks ago You’re invited to the Victoria Branch and Victoria CRA bowling event! When: Saturday, December 12, 2026, from 11:30 AM to 13:30 PM PCTWhere: Langford Lanes, 1097 Langford Pkwy, Victoria, BC, V9B 0A5This event is open to all Victoria Branch and Victoria CRA members and their families. Lunch and beverages will be provided. RSVP here by December 7, 2026. Space is limited, and registrations will be accepted on a first-come, first-served basis. You’ll receive a confirmation email once your registration is complete. If your plans change, please cancel early via email Gem Frances at gryhanen@pipsc.ca so another member can take your spot.",
   "source": "news",
   "scrapedAt": "2026-12-02T07:16:33.961Z"
+ },
+ "91062": {
+  "id": 91062,
+  "slug": "sp-victoria-sub-group-winter-wonderland-skating-party",
+  "link": "https://pipsc.ca/sp-victoria-sub-group-winter-wonderland-skating-party/",
+  "title": "SP Victoria Sub-Group Winter Wonderland Skating Party",
+  "published": "2026-12-02T19:54:08",
+  "modified": "2026-12-02T19:54:10",
+  "taxonomies": {
+   "region": [],
+   "group": [
+    171,
+    669
+   ],
+   "employer": [],
+   "chapter": []
+  },
+  "startDate": "2026-12-29",
+  "endDate": "2026-12-29",
+  "startTime": "16:45",
+  "endTime": "17:45",
+  "tzLabel": null,
+  "localTimes": true,
+  "location": [
+   "Panorama Recreation Centre, Arena A, 1885 Forest Park Drive, North Saanich, BCCost: Free Enjoy: Free ice skating for all ages and skill levels (free skate renta"
+  ],
+  "description": "Published December 2, 2026 | Last updated 22 hours ago Join the PIPSC Victoria SP Sub-Group for a Winter Wonderland Skating Party! Bring the whole family for free winter fun! Whether you’re a beginner or an experienced skater, there’s something for everyone to enjoy. A seating area will also be available for non-skaters to enjoy the lights and music. When: Tuesday, December 29, 2026, from 4:45 PM to 5:45 PMWhere: Panorama Recreation Centre, Arena A, 1885 Forest Park Drive, North Saanich, BCCost: Free Enjoy: Free ice skating for all ages and skill levels (free skate rentals available!) Hot cocoa to keep you warm and cozy Holiday music to set the perfect winter vibe Holiday decorations and twinkling lights to make the event extra special Space is limited to 75 participants. Please RSVP today by emailing michelle.cote@pipsc.ca.",
+  "source": "news",
+  "scrapedAt": "2026-12-03T18:48:41.347Z"
  }
 }
