@@ -24,7 +24,7 @@
 // we warn when the system tzdata is newer.
 
 import { readFile, writeFile, mkdir, rm, copyFile } from 'node:fs/promises';
-import { TZ_MAP } from './parse-event.mjs';
+import { TZ_MAP, withProseFallback } from './parse-event.mjs';
 import { zonedToUTC, utcToZonedWall } from './zoned-time.mjs';
 
 const DATA_DIR = new URL('../data/', import.meta.url);
@@ -44,7 +44,9 @@ const STRUCTURED_LOCAL_SINCE = '2026-08-20T00:00:00Z';
   }
 }
 
-const events = Object.values(JSON.parse(await readFile(new URL('events.json', DATA_DIR), 'utf8')));
+// withProseFallback: stored events with no date whose stored description/title
+// the current prose parser can date (they'd only be re-parsed on re-scrape).
+const events = Object.values(JSON.parse(await readFile(new URL('events.json', DATA_DIR), 'utf8'))).map(withProseFallback);
 const news = Object.values(JSON.parse(await readFile(new URL('news-events.json', DATA_DIR), 'utf8').catch(() => '{}')));
 const terms = JSON.parse(await readFile(new URL('terms.json', DATA_DIR), 'utf8'));
 const state = JSON.parse(await readFile(new URL('state.json', DATA_DIR), 'utf8'));
@@ -63,14 +65,17 @@ const cutoffPast = new Date(Date.now() - 90 * 86400_000).toISOString().slice(0, 
 const enriched = allSources
   .filter((e) => e.startDate && !e.missing)
   .map((e) => {
-    // Prose times (localTimes) stay wall-clock (see startLocal). Structured
-    // times are UTC text if scraped before the cutoff, local text after.
+    // Structured times are UTC text if scraped before the cutoff, local text
+    // after. Prose times (localTimes) are wall-clock as written (startLocal);
+    // they also get UTC instants when a zone was named ("6:30 PM PT"), read
+    // as the label's regional zone, so "PDT" in December means Pacific time.
     const structured = e.startTime && !e.localTimes;
     const tz = TZ_MAP[e.tzLabel] ?? (structured ? 'America/Toronto' : null);
-    const utcText = !e.scrapedAt || e.scrapedAt < STRUCTURED_LOCAL_SINCE;
+    const zonedProse = e.localTimes && e.startTime && tz;
+    const utcText = structured && (!e.scrapedAt || e.scrapedAt < STRUCTURED_LOCAL_SINCE);
     const toUTC = (date, time) => (utcText ? `${date}T${time}:00Z` : zonedToUTC(date, time, tz));
-    const startUTC = structured ? toUTC(e.startDate, e.startTime) : null;
-    let endUTC = structured && e.endTime ? toUTC(e.endDate ?? e.startDate, e.endTime) : null;
+    const startUTC = structured || zonedProse ? toUTC(e.startDate, e.startTime) : null;
+    let endUTC = (structured || zonedProse) && e.endTime ? toUTC(e.endDate ?? e.startDate, e.endTime) : null;
     // An end at or before the start (e.g. "12:00 PM - 10:00 AM" on one day)
     // is a data-entry error; we can't tell which half is wrong, so keep the
     // start (what attendees need) and treat the event as open-ended.
@@ -150,8 +155,8 @@ function vevent(e, dtstamp) {
     lines.push(`DTSTART:${icsUTC(e.startUTC)}`);
     lines.push(`DTEND:${icsUTC(e.endUTC ?? plusMs(e.startUTC, DEFAULT_DURATION_MS))}`);
   } else if (e.startLocal) {
-    // Prose-sourced wall-clock time; emit floating so clients show it as
-    // written (venue-local dinners etc. — tz label usually absent).
+    // Prose-sourced wall-clock time with no zone named (zoned prose times
+    // have startUTC); emit floating so clients show it as written.
     const flat = (s) => s.slice(0, 16).replace(/[-:]/g, '') + '00';
     lines.push(`DTSTART:${flat(e.startLocal)}`);
     const end = e.endLocal && e.endLocal > e.startLocal ? e.endLocal : plusMs(e.startLocal, DEFAULT_DURATION_MS);

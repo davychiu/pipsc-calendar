@@ -22,10 +22,10 @@ pipsc.ca event pages ──┘                                    (events.json, 
   employer/chapter taxonomies), then fetches only new or modified event pages
   and scrapes the date/time/location block the API doesn't expose; upcoming
   events are also re-scraped weekly and missing (404) pages retried. It also
-  mines news posts for event announcements ("When: … Where: …" lines), since
-  some events — branch socials, dine-outs, AGMs — are published only as news
-  and never appear on the official events page; prose times are kept as
-  wall-clock values. Incremental by default via `modified_after`; `--full`
+  mines news posts for event announcements ("When:"/"Date:"/"Time:" lines,
+  English or French), since some events — branch socials, dine-outs, AGMs —
+  are published only as news and never appear on the official events page;
+  prose times are kept as wall-clock values. Incremental by default via `modified_after`; `--full`
   re-sweeps the whole index and prunes deleted events. Detail fetches are
   serialized with a 700 ms delay.
 - **`src/build.mjs`** — writes the frontend payload (`site/events.json`) and
@@ -47,6 +47,14 @@ before that cutoff (`scrapedAt`), and otherwise converts the local time in the
 labeled zone to UTC. Sync re-scrapes upcoming events weekly, so their stored
 text converges on the new local display. The original display string is
 preserved in `data/events.json` under `raw`.
+
+Event pages without that block, and news posts, are dated from their prose
+(`parseProseEvent`: "When:"/"Date:"/"Time:"/"Heure :" lines, else a dated
+title). Prose times are wall-clock times as written: the site shows them
+as-is, and feeds give them as UTC when a zone was named ("6:30 PM PT"; PST/PDT
+etc. are read as the regional zone, whatever the season) or as floating local
+times when not. `build.mjs` also re-parses stored undated events, so parser
+improvements apply without re-scraping.
 
 ## Usage
 

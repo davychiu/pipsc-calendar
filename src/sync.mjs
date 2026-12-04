@@ -7,8 +7,9 @@
 //   node src/sync.mjs --limit 20     cap detail-page fetches (for testing)
 //
 // A detail page is (re)scraped when it is new, its REST `modified` changed,
-// it is upcoming and was last scraped over RESCRAPE_UPCOMING_DAYS ago (page
-// content can change without a `modified` bump), or it is a missing (404)
+// it is upcoming (by its stored date, or the date the current prose parser
+// finds in its stored text) and was last scraped over RESCRAPE_UPCOMING_DAYS
+// ago (page content can change without a `modified` bump), or it is a missing (404)
 // page due for a retry (see missingRetryDue).
 //
 // Politeness: serialized detail fetches with a delay; incremental runs touch
@@ -16,7 +17,7 @@
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import * as cheerio from 'cheerio';
-import { parseEventPage, parseProseEvent } from './parse-event.mjs';
+import { parseEventPage, parseProseEvent, withProseFallback } from './parse-event.mjs';
 
 const decodeEntities = (s) => cheerio.load(`<x>${s ?? ''}</x>`)('x').text().trim();
 
@@ -170,7 +171,9 @@ async function syncNews(state) {
   let found = 0;
   for (const p of index) {
     const text = cheerio.load(p.content?.rendered ?? '')('body').text().replace(/\s+/g, ' ').trim();
-    const prose = parseProseEvent(text);
+    // A news post must state a time: a bare date in a news post is too often
+    // not an event (deadlines, anniversaries, recaps).
+    const prose = parseProseEvent(text, { published: p.date, requireTime: true });
     if (!prose || prose.startDate < p.date?.slice(0, 10)) {
       delete news[p.id]; // announcement edited away, or date precedes publication (misparse)
       continue;
@@ -274,7 +277,9 @@ async function main() {
       const due = missingRetryDue(prev, now);
       if (due === 'grace') missingGrace.push(item);
       else if (due === 'backlog') missingBacklog.push({ item, last: prev.scrapedAt });
-    } else if (isUpcoming(prev, today) && now - Date.parse(prev.scrapedAt) > RESCRAPE_UPCOMING_DAYS * DAY_MS) {
+    } else if (isUpcoming(withProseFallback(prev), today) && now - Date.parse(prev.scrapedAt) > RESCRAPE_UPCOMING_DAYS * DAY_MS) {
+      // (withProseFallback: a stored undated event whose stored text the
+      // current prose parser can date counts as upcoming too.)
       stale.push(item);
     }
   }
@@ -299,7 +304,7 @@ async function main() {
       await sleep(DELAY_MS);
       continue;
     }
-    const detail = html ? parseEventPage(html) : {};
+    const detail = html ? parseEventPage(html, { title: e.title, published: e.published }) : {};
     const scrapedAt = new Date().toISOString();
     events[e.id] = { ...e, ...detail, scrapedAt };
     if (html === null) {
@@ -329,7 +334,7 @@ async function main() {
   await writeFile(EVENTS_FILE, JSON.stringify(events, null, 1));
   await writeFile(STATE_FILE, JSON.stringify(newState, null, 1));
 
-  const noDate = Object.values(events).filter((e) => e.scrapedAt && !e.startDate && !e.missing).length;
+  const noDate = Object.values(events).filter((e) => e.scrapedAt && !withProseFallback(e).startDate && !e.missing).length;
   const missing = Object.values(events).filter((e) => e.missing).length;
   console.log(`fetched ${done} pages (${recovered} previously missing now found, ${failed.length} failed); ` +
     `total stored: ${Object.keys(events).length}; missing: ${missing}; scraped without parseable date: ${noDate}`);
