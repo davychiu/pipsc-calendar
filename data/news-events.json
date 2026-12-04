@@ -4173,5 +4173,60 @@
   "description": "Published December 2, 2026 | Last updated 1 day ago Join the PIPSC Victoria SP Sub-Group for a Winter Wonderland Skating Party! Bring the whole family for free winter fun! Whether you’re a beginner or an experienced skater, there’s something for everyone to enjoy. A seating area will also be available for non-skaters to enjoy the lights and music. When: Tuesday, December 29, 2026, from 4:45 PM to 5:45 PMWhere: Panorama Recreation Centre, Arena A, 1885 Forest Park Drive, North Saanich, BCCost: Free Enjoy: Free ice skating for all ages and skill levels (free skate rentals available!) Hot cocoa to keep you warm and cozy Holiday music to set the perfect winter vibe Holiday decorations and twinkling lights to make the event extra special Space is limited to 75 participants. Please RSVP today by emailing michelle.cote@pipsc.ca.",
   "source": "news",
   "scrapedAt": "2026-12-04T15:20:31.692Z"
+ },
+ "91125": {
+  "id": 91125,
+  "slug": "wear-black-in-support-of-afs-bargaining-join-our-bargaining-update-town-hall-2",
+  "link": "https://pipsc.ca/wear-black-in-support-of-afs-bargaining-join-our-bargaining-update-town-hall-2/",
+  "title": "Wear Black in Support of AFS Bargaining & Join Our Bargaining Update Town Hall",
+  "published": "2026-12-03T15:54:22",
+  "modified": "2026-12-04T13:54:33",
+  "taxonomies": {
+   "region": [],
+   "group": [
+    153
+   ],
+   "employer": [],
+   "chapter": []
+  },
+  "startDate": "2026-12-11",
+  "endDate": "2026-12-11",
+  "startTime": "12:00",
+  "endTime": null,
+  "tzLabel": "ET",
+  "localTimes": true,
+  "location": [],
+  "description": "Dear AFS Members, Our AFS Bargaining Team is at the table next week. To demonstrate our solidarity and strengthen our position at the bargaining table, we ask all AFS members to wear black on Wednesday, December 9, whether you are working in the office, attending meetings, or participating virtually. Wearing black sends a clear message: AFS members stand united in support of fair wages, improved working conditions, and a collective agreement that reflects the value of our work. By wearing your black shirt, you show support for our bargaining team and demonstrate to CRA management that we are committed to achieving a fair deal. AFS Bargaining Update Town Hall You are invited to attend an AFS Bargaining Update Town Hall via Zoom. During this session, the bargaining team will discuss the CRA’s proposals and provide the latest updates from the bargaining table. Date: December 11, 2026Time: 12:00 p.m. Eastern Time Register in advance:Register for the English Zoom Town Hall After registering, you will receive a confirmation email containing information on how to join the meeting. Please share this information with your colleagues and send your black-shirt photos to afs_barg_team@pipsc.ca. In solidarity, Chris RoachMobilizer, AFS Bargaining Team",
+  "source": "news",
+  "scrapedAt": "2026-12-04T16:30:48.117Z"
+ },
+ "91211": {
+  "id": 91211,
+  "slug": "saint-john-sh-sub-group-christmas-social",
+  "link": "https://pipsc.ca/saint-john-sh-sub-group-christmas-social/",
+  "title": "Saint John SH Sub-Group Christmas Social",
+  "published": "2026-12-04T14:31:24",
+  "modified": "2026-12-04T14:31:26",
+  "taxonomies": {
+   "region": [],
+   "group": [
+    178,
+    1355
+   ],
+   "employer": [],
+   "chapter": []
+  },
+  "startDate": "2026-12-17",
+  "endDate": "2026-12-17",
+  "startTime": "17:00",
+  "endTime": null,
+  "tzLabel": null,
+  "localTimes": true,
+  "location": [
+   "The Mars Hotel, 60 Water Street, Saint John, NB"
+  ],
+  "description": "The Saint John NB SH Sub-Group is hosting a Christmas Social on December 17, 2026, at 5:00 p.m. You are warmly invited to join us at The Mars Hotel for an evening of holiday cheer, great company, and festive fun. Event Details Date: December 17, 2026Time: 5:00 p.m.Location: The Mars Hotel, 60 Water Street, Saint John, NB RSVP: Please confirm your attendance by December 15, 2026, by contacting Jessica Theriault at Jessica.Theriault@pipsc.ca. We hope you can join us as we celebrate the holiday season together. We look forward to seeing you there!",
+  "source": "news",
+  "scrapedAt": "2026-12-04T16:30:48.112Z"
  }
 }
