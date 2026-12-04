@@ -14,9 +14,7 @@ on:
     branches: [main]
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: sync
@@ -25,13 +23,20 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: npm ci
+      - id: deps
+        run: npm ci
       - name: Sync events
+        id: sync
         run: |
           if [ "${{ github.event.schedule }}" = "43 9 1 * *" ] || [ "${{ inputs.full }}" = "true" ]; then
             node src/sync.mjs --full
@@ -43,11 +48,56 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "chore: sync event data"
-          git push
+          if git diff --cached --quiet; then echo "No data changes"; exit 0; fi
+          git commit -m "chore: sync event data"
+          # main may have moved since checkout (e.g. a manual push): rebase onto it, retry a few times.
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
+      # If pipsc.ca failed mid-sync, drop the partial data/ writes and still deploy
+      # the last committed data (plus any src/ changes). The run stays red.
+      - name: Discard partial sync output
+        if: failure() && steps.sync.outcome == 'failure'
+        run: git checkout -- data/ && git clean -fdq -- data/
       - name: Build site
+        id: build
+        if: ${{ !cancelled() && steps.deps.outcome == 'success' }}
         run: node src/build.mjs
-      - uses: actions/upload-pages-artifact@v3
+      - name: Upload Pages artifact
+        id: upload
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
-      - uses: actions/deploy-pages@v4
+
+  # Deploy runs in its own job: deploy-pages looks the artifact up by name, and a lookup
+  # made right after the upload in the same job intermittently sees no artifact
+  # (actions/deploy-pages#451, #458). A separate job also makes "Re-run failed jobs" safe,
+  # since it does not upload a second "github-pages" artifact into the run.
+  deploy:
+    needs: sync
+    if: ${{ !cancelled() && needs.sync.outputs.artifact_id != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy-retry.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # The artifact listing can lag the upload by up to ~1 minute; retry once.
+      - name: Wait before retrying
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy to GitHub Pages (retry)
+        id: deploy-retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
