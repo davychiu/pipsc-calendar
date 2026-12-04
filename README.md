@@ -20,31 +20,33 @@ pipsc.ca event pages ──┘                                    (events.json, 
 - **`src/sync.mjs`** — pulls the event index from the public WordPress REST API
   (`/wp-json/wp/v2/event`, which exposes titles, links, and region/group/
   employer/chapter taxonomies), then fetches only new or modified event pages
-  and scrapes the date/time/location block the API doesn't expose. It also
+  and scrapes the date/time/location block the API doesn't expose; upcoming
+  events are also re-scraped weekly and missing (404) pages retried. It also
   mines news posts for event announcements ("When: … Where: …" lines), since
   some events — branch socials, dine-outs, AGMs — are published only as news
-  and never appear on the official events page; prose times are genuine local
-  times (unlike the structured block, see below) and are kept as wall-clock
-  values. Incremental by default via `modified_after`; `--full` re-sweeps the
-  whole index and prunes deleted events. Detail fetches are serialized with a
-  700 ms delay.
+  and never appear on the official events page; prose times are kept as
+  wall-clock values. Incremental by default via `modified_after`; `--full`
+  re-sweeps the whole index and prunes deleted events. Detail fetches are
+  serialized with a 700 ms delay.
 - **`src/build.mjs`** — writes the frontend payload (`site/events.json`) and
   iCalendar feeds (`site/feeds/*.ics`): one for all upcoming events plus one
-  per region.
+  per region (every region that has ever had an event, so subscribed URLs
+  keep working when a region has nothing upcoming). These outputs are
+  generated in CI and not committed.
 - **`site/`** — zero-dependency static frontend (list + month views).
 - **`.github/workflows/sync.yml`** — syncs twice daily, commits data, deploys
   to GitHub Pages. Monthly full sweep on the 1st.
 
-## The timezone quirk
+## Times and timezones
 
-pipsc.ca displays raw **UTC clock times labeled with the event's local
-timezone** (e.g. an Edmonton AGM shown as "11:00 PM (MT)" that actually runs
-at 5:00 PM MT). Verified against known meeting times and the start-hour
-distribution of scraped events. This project interprets scraped times as UTC,
-so the ICS feeds and the frontend show **correct local times** — they will
-intentionally disagree with the times printed on pipsc.ca. The original
-display string is preserved in `data/events.json` under `raw`. If PIPSC ever
-fixes their rendering, drop the UTC interpretation in `src/build.mjs`.
+Until 2026-08-19, pipsc.ca displayed raw **UTC clock times labeled with the
+event's local timezone** (e.g. an Edmonton AGM shown as "11:00 PM (MT)" that
+actually ran at 5:00 PM MT). From 2026-08-20 it shows genuine local times.
+`src/build.mjs` therefore reads a scraped time as UTC if the page was scraped
+before that cutoff (`scrapedAt`), and otherwise converts the local time in the
+labeled zone to UTC. Sync re-scrapes upcoming events weekly, so their stored
+text converges on the new local display. The original display string is
+preserved in `data/events.json` under `raw`.
 
 ## Usage
 

@@ -10,13 +10,16 @@ export const TZ_MAP = {
   PT: 'America/Vancouver',
   MT: 'America/Edmonton',
   CT: 'America/Winnipeg',
+  // pipsc.ca uses "CST" only for Saskatchewan events (Regina, Saskatoon,
+  // Prince Albert), including in summer: Saskatchewan has no DST.
+  CST: 'America/Regina',
   ET: 'America/Toronto',
   AT: 'America/Halifax',
   NT: 'America/St_Johns',
   NST: 'America/St_Johns',
   PST: 'America/Vancouver', PDT: 'America/Vancouver',
   MST: 'America/Edmonton', MDT: 'America/Edmonton',
-  CST: 'America/Winnipeg', CDT: 'America/Winnipeg',
+  CDT: 'America/Winnipeg',
   EST: 'America/Toronto', EDT: 'America/Toronto',
   AST: 'America/Halifax', ADT: 'America/Halifax',
   UTC: 'UTC', GMT: 'UTC',
@@ -64,8 +67,8 @@ export function parseDateLine(line) {
 //   "When: Friday, July 31, 2026, at 6:00 PM Where: Tony's..., Whitehorse, YT Cost: ..."
 //   "When: Wednesday, May 27, 2026 – 5:30 to 9:00pm"
 //   "When: May 27 2026, at 12:00 PM PT Where: 401 Burrard St."
-// Unlike the structured date block (raw UTC), prose times are genuine local
-// times as written, so results carry localTimes: true.
+// Prose times are local wall-clock times as written, usually with no zone,
+// so results carry localTimes: true and stay floating (see build.mjs).
 const TZ_TOKEN = /\b(PT|MT|CT|ET|AT|NT|PST|PDT|MST|MDT|CST|CDT|EST|EDT|AST|ADT|NST|NDT)\b/;
 
 function to24h(hourStr, minStr, meridiem) {

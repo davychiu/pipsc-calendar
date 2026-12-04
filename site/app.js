@@ -72,14 +72,20 @@
   const EVENTS = DATA.events;
   const todayISO = new Date().toLocaleDateString('en-CA'); // viewer-local YYYY-MM-DD
 
-  // Display dates: for timed events, the calendar day in the event's own
-  // timezone (the stored startDate/endDate are UTC dates and can be off by
-  // one around midnight UTC); for all-day and wall-clock events, the stored
-  // dates. Always 'en-CA' — it yields the ISO YYYY-MM-DD used as a key.
+  // Display dates: for timed (structured) events, the date part of the
+  // event-local wall clock from build.mjs (startWall/endWall); for all-day
+  // and prose wall-clock events, the stored dates. A timed event without a
+  // usable end (open-ended, or an end before its start, which build.mjs
+  // drops) shows only its start; it spans days only if its dates say so.
+  // Older events.json without *Wall fields: fall back to converting startUTC.
+  // Always 'en-CA' — it yields the ISO YYYY-MM-DD used as a key.
   const localDate = (iso, tz) => new Date(iso).toLocaleDateString('en-CA', { timeZone: tz || 'America/Toronto' });
   for (const e of EVENTS) {
-    e.dispStart = e.startUTC ? localDate(e.startUTC, e.tz) : e.startDate;
-    e.dispEnd = e.endUTC ? localDate(e.endUTC, e.tz) : (e.startUTC ? e.dispStart : e.endDate);
+    e.dispStart = e.startWall ? e.startWall.slice(0, 10) : e.startUTC ? localDate(e.startUTC, e.tz) : e.startDate;
+    e.dispEnd = e.endWall ? e.endWall.slice(0, 10)
+      : e.endUTC ? localDate(e.endUTC, e.tz)
+      : e.startUTC ? (e.endDate > e.startDate ? e.endDate : e.dispStart)
+      : e.endDate;
     if (e.dispEnd < e.dispStart) e.dispEnd = e.dispStart;
   }
   EVENTS.sort((a, b) => a.dispStart.localeCompare(b.dispStart) || (a.startUTC ?? a.startLocal ?? '').localeCompare(b.startUTC ?? b.startLocal ?? ''));
@@ -123,11 +129,15 @@
     return `${h}:${String(m).padStart(2, '0')} ${mer}`;
   };
   const fmtTime = (e) => {
-    if (e.startLocal) {
-      // prose-sourced wall-clock time, shown as written
-      const s = fmtClock(e.startLocal.slice(11));
+    // Wall-clock times are shown as written: prose times (startLocal) and the
+    // event-local time of structured events (startWall). Converting startUTC
+    // with the browser's tz rules could disagree with pipsc.ca's.
+    const wallStart = e.startLocal ?? e.startWall;
+    if (wallStart) {
+      const wallEnd = e.startLocal ? e.endLocal : e.endWall;
+      const s = fmtClock(wallStart.slice(11));
       const label = e.tzLabel ? ` (${e.tzLabel})` : '';
-      return e.endLocal ? `${s} – ${fmtClock(e.endLocal.slice(11))}${label}` : s + label;
+      return wallEnd ? `${s} – ${fmtClock(wallEnd.slice(11))}${label}` : s + label;
     }
     if (!e.startUTC) return T().allDay;
     const opt = { timeZone: e.tz, hour: 'numeric', minute: '2-digit' };
