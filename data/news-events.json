@@ -2769,7 +2769,7 @@
   "link": "https://pipsc.ca/it-bytes-bargaining-update-2/",
   "title": "IT Bytes – Bargaining Update #2",
   "published": "2026-01-15T00:00:00",
-  "modified": "2026-03-31T19:43:47",
+  "modified": "2026-12-10T17:05:50",
   "taxonomies": {
    "region": [],
    "group": [
@@ -2787,7 +2787,7 @@
   "location": [],
   "description": "We are well underway in a new round of bargaining with the Treasury Board Secretariat. All of our preparations – bargaining team formation, bargaining survey, proposals committee meetings, and development of our proposals package – lead us to the next phase of negotiations: meeting with the employer to negotiate a new collective agreement. The IT Group has agreed with the Treasury Board to exchange proposals on January 20, 2026. Please find below the link to both proposal documents. IT Group’s Proposals Employer’s Proposals In order to share information and context on our proposals for this bargaining round, we invite you to attend one of virtual information sessions on the following dates: January 27, 2026: 3:00 PM ET (English) https://pipsc.zoom.us/j/91371410401?pwd=nRvREraoyoKlq3Fc7GVz9i3mzsDH3Q.1 January 28, 2026: 12:00 PM ET (French) https://pipsc.zoom.us/j/98136296320?pwd=x8oEPfmChM5RKI8ATER9MXWTiSwInc.1 January 28, 2026: 7:00 PM ET (English) https://pipsc.zoom.us/j/98879400762?pwd=TBKzhX0NjKPqb1YfKntnHaoZIeRuL9.1 January 29, 2026: 12:00 ET (English) https://pipsc.zoom.us/j/96202712547?pwd=0idOQXKztyTxowqXDS4Yhb4UbUBaSz.1 Your Bargaining Team will meet with the employer for the first session of negotiations on February 11 and 12, 2026. As is normal in negotiations, we will discuss non-monetary issues before we discuss salary. We are currently working with PIPSC researchers and economists to develop our pay proposal. We will share the details of our pay proposal with you",
   "source": "news",
-  "scrapedAt": "2026-12-04T16:40:52.257Z"
+  "scrapedAt": "2026-12-10T20:53:42.009Z"
  },
  "51326": {
   "id": 51326,
@@ -2922,6 +2922,33 @@
   "description": "Your TBH-RT Bargaining Team is pleased to announce that on January 30, 2026 we reached a tentative agreement with our Employer, the Thunder Bay Regional Health Sciences Centre. We are pleased to now share the details of that tentative agreement. Documents for review Before voting, please take the time to review the two documents we’ve prepared for you: 1. Memorandum of Settlement and, 2 Changes to the Collective Agreement After you’ve reviewed the documents, the bargaining team will do our best to answer any questions. Here are some highlights of the Tentative Agreement – A one time $3,000 lump sum payment – Wage increases of 3% for 2025 and 2.25% in 2026 (same as ONA & Sunnybrook) – Maternity & parental top up increased from 84% to 93% – Dental crowns, bridges and repairs increased from $1,000 to $1,700 – Orthodontics increased from $2,000 to $2,500 – Psychologist benefits increased from $800 to $1,200 – Removal of referral requirement for massage, physiotherapy and chiropractic. This agreement must now be ratified by the TBH-RT Group membership. There will be an in-person ratification information session to go over the tentative agreement in more detail. Date: February 24, 2026 – from 6:00pm – 8:00pm Location: Thunder Bay Regional Health Services Centre Room: Main Meeting Room Zoom: https://pipsc.zoom.us/j/95490292625?pwd=L7a7xqUaCrBbdNkbgU2PrIK7NWzvx5.1 Meeting ID: 954 9029 2625 Passcode: 317888 Electronic Ratification Vote During the ratification information session, acce",
   "source": "news",
   "scrapedAt": "2026-12-04T16:40:52.176Z"
+ },
+ "55594": {
+  "id": 55594,
+  "slug": "pipsc-sp-sub-group-lunch-learn-meet-your-execs-2026-bargaining-team",
+  "link": "https://pipsc.ca/pipsc-sp-sub-group-lunch-learn-meet-your-execs-2026-bargaining-team/",
+  "title": "PIPSC SP Sub-Group Lunch & Learn – Meet Your Execs + 2026 Bargaining Team",
+  "published": "2025-05-15T00:00:00",
+  "modified": "2026-12-10T18:08:14",
+  "taxonomies": {
+   "region": [],
+   "group": [
+    171,
+    848
+   ],
+   "employer": [],
+   "chapter": []
+  },
+  "startDate": "2025-05-27",
+  "endDate": "2025-05-27",
+  "startTime": "12:00",
+  "endTime": "13:00",
+  "tzLabel": "EST",
+  "localTimes": true,
+  "location": [],
+  "description": "Dear SP Members, The Hamilton-Burlington SP Sub-Group (Applied Science and Patent Examination Group) invites you to a Lunch & Learn at the Canada Centre for Inland Waters (CCIW)! Date: Tuesday, May 27, 2025 Time: 12:00 PM – 1:00 PM EST Location: EC CONF Burlington-CCIW-2 | L225S/VC | Pers60 CONF EC Join us to meet your Sub-Group Executive Team and learn about the 2026 Bargaining Team as we head into collective agreement negotiations. This is a great opportunity to ask questions, share input, and connect with fellow SP members. Pizza and drinks will be served! Please include your preference when you RSVP: Veggie, Pepperoni, or Meat Lovers. If you have any dietary restrictions (e.g., gluten or cheese intolerance), please let us know so we can accommodate you. RSVP by Tuesday, May 20 by emailing npatel@pipsc.ca We look forward to seeing you there! Please feel free to forward this invitation to any SP Sub-Group members who may not have received it. Thank you, – The Hamilton-Burlington SP Sub-Group Executive",
+  "source": "news",
+  "scrapedAt": "2026-12-10T20:53:42.027Z"
  },
  "55627": {
   "id": 55627,
@@ -5978,6 +6005,33 @@
   "source": "news",
   "scrapedAt": "2026-12-04T16:40:52.175Z"
  },
+ "57882": {
+  "id": 57882,
+  "slug": "pipsc-sp-sub-group-lunch-learn-meet-your-execs-2026-bargaining-team-2",
+  "link": "https://pipsc.ca/pipsc-sp-sub-group-lunch-learn-meet-your-execs-2026-bargaining-team-2/",
+  "title": "PIPSC SP Sub-Group Lunch & Learn – Meet Your Execs + 2026 Bargaining Team",
+  "published": "2025-05-15T00:00:00",
+  "modified": "2026-12-10T18:08:04",
+  "taxonomies": {
+   "region": [],
+   "group": [
+    171,
+    848
+   ],
+   "employer": [],
+   "chapter": []
+  },
+  "startDate": "2025-05-27",
+  "endDate": "2025-05-27",
+  "startTime": "12:00",
+  "endTime": "13:00",
+  "tzLabel": "EST",
+  "localTimes": true,
+  "location": [],
+  "description": "Dear SP Members, The Hamilton-Burlington SP Sub-Group (Applied Science and Patent Examination Group) invites you to a Lunch & Learn at the Canada Centre for Inland Waters (CCIW)! Date: Tuesday, May 27, 2025 Time: 12:00 PM – 1:00 PM EST Location: EC CONF Burlington-CCIW-2 | L225S/VC | Pers60 CONF EC Join us to meet your Sub-Group Executive Team and learn about the 2026 Bargaining Team as we head into collective agreement negotiations. This is a great opportunity to ask questions, share input, and connect with fellow SP members. Pizza and drinks will be served! Please include your preference when you RSVP: Veggie, Pepperoni, or Meat Lovers. If you have any dietary restrictions (e.g., gluten or cheese intolerance), please let us know so we can accommodate you. RSVP by Tuesday, May 20 by emailing npatel@pipsc.ca We look forward to seeing you there! Please feel free to forward this invitation to any SP Sub-Group members who may not have received it. Thank you, – The Hamilton-Burlington SP Sub-Group Executive",
+  "source": "news",
+  "scrapedAt": "2026-12-10T20:53:42.026Z"
+ },
  "57916": {
   "id": 57916,
   "slug": "nr-vancouver-island-sub-group-lunch-and-learn-practicing-professionally-what-federal-engineers-need-to-know-2",
@@ -7987,7 +8041,7 @@
   "link": "https://pipsc.ca/is-job-security-important-to-you/",
   "title": "Join us: bargaining update on Work Force Adjustment",
   "published": "2026-05-22T14:54:56",
-  "modified": "2026-05-22T19:25:22",
+  "modified": "2026-12-10T17:04:08",
   "taxonomies": {
    "region": [],
    "group": [
@@ -8005,7 +8059,7 @@
   "location": [],
   "description": "IT Group information sessions on bargaining and Work Force Adjustment Published May 22, 2026 | Last updated 6 months ago The Treasury Board is seeking to remove job-protection safeguards in your contract under the Work Force Adjustment article, which would limit our ability to negotiate any improvements. Your bargaining team is meeting in May and June and will be fighting to keep job protection in your contract under the Work Force Adjustment article. Join us for a lunchtime information session on Zoom on one of the following dates: May 26 at 12:00 PM AT (English) May 26 at 12:00 PM MT (English) May 27 at 12:15 PM ET (French) May 27 at 12:00 PM PT (English) We will be holding more information sessions in the next few weeks and following up with a short survey, so stay tuned! If you have questions, please contact TI_questions_IT@pipsc.ca.",
   "source": "news",
-  "scrapedAt": "2026-12-04T16:40:51.941Z"
+  "scrapedAt": "2026-12-10T20:53:42.003Z"
  },
  "76244": {
   "id": 76244,
@@ -8040,7 +8094,7 @@
   "link": "https://pipsc.ca/join-us-bargaining-update-on-work-force-adjustment/",
   "title": "Join us: bargaining update on Work Force Adjustment",
   "published": "2026-06-04T13:58:35",
-  "modified": "2026-06-04T17:30:38",
+  "modified": "2026-12-10T18:25:09",
   "taxonomies": {
    "region": [],
    "group": [
@@ -8062,7 +8116,7 @@
   "location": [],
   "description": "Published June 4, 2026 | Last updated 6 months ago The Treasury Board is seeking to remove job-protection safeguards in your contract under the Work Force Adjustment article, which would limit our ability to negotiate any improvements. Your bargaining team is meeting on June 10-11, 2026, and will be fighting to keep job protection in your contract under the Work Force Adjustment article. Join your fellow NCR members for a lunchtime information session on Zoom on one of the following dates: – Monday June 8, 2026, at 12:00 PM EST (English)– Tuesday June 9, 2026, at 12:00 PM EST (French)– Wednesday June 10, 2026, at 12:00 PM EST (English)– Thursday June 11, 2026, at 12:00 PM EST (English) To join one of these sessions, click on the Zoom link below: https://pipsc.zoom.us/j/91667199459?pwd=BgxXTrldDRxzobaW2zt67Lwfk7HXya.1 Zoom No.: 916 6719 9459 Passcode: 659991 We will be holding more information sessions in the next few weeks and following up with a short survey, so stay tuned! If you have questions, please contact TI_questions_IT@pipsc.ca.",
   "source": "news",
-  "scrapedAt": "2026-12-04T16:40:51.910Z"
+  "scrapedAt": "2026-12-10T20:53:42.000Z"
  },
  "78785": {
   "id": 78785,
