@@ -57511,8 +57511,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:38.945Z",
-  "missing": true
+  "startDate": "2024-08-26",
+  "endDate": "2024-08-26",
+  "startTime": "09:00",
+  "endTime": "17:00",
+  "tzLabel": "ET",
+  "raw": "August 26, 2024 - August 26, 2024 | 9:00 AM - 5:00 PM (ET)",
+  "location": [
+   "Nope",
+   "Ottawa"
+  ],
+  "description": "Event contact: Caroline Letourneau Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will ",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/planification-de-la-consultation-strategique-de-navcan-les-26-aout-2024/",
+  "scrapedAt": "2026-12-14T22:41:51.270Z"
  },
  "8499": {
   "id": 8499,
@@ -57529,8 +57541,23 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:40.006Z",
-  "missing": true
+  "startDate": "2025-06-13",
+  "endDate": "2025-06-13",
+  "startTime": "09:00",
+  "endTime": "15:00",
+  "tzLabel": "ET",
+  "raw": "June 13, 2025 - June 13, 2025 | 9:00 AM - 3:00 PM (ET)",
+  "location": [
+   "Four Points Sheraton Meadowvale",
+   "Four Points Sheraton Meadowvale",
+   "Mississauga, ON"
+  ],
+  "description": "Event contact: Elizabeth Morin Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be d",
+  "links": {
+   "CFIA - Veterinary Medicine Group": "https://pipsc.ca/group/cfia-veterinary-medicine-group-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/rencontre-des-presidents-des-sous-groupes-acia-vm-13-juin-25-en-personne/",
+  "scrapedAt": "2026-12-14T22:41:52.732Z"
  },
  "8502": {
   "id": 8502,
@@ -57753,8 +57780,17 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:33.771Z",
-  "missing": true
+  "startDate": "2023-06-23",
+  "endDate": "2023-06-23",
+  "startTime": "09:00",
+  "endTime": "13:00",
+  "tzLabel": "ET",
+  "raw": "June 23, 2023 - June 23, 2023 | 9:00 AM - 1:00 PM (ET)",
+  "location": [],
+  "description": "Event contact: Linda Gauthier Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be de",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/environmental-committee/",
+  "scrapedAt": "2026-12-14T22:41:49.967Z"
  },
  "8518": {
   "id": 8518,
@@ -58044,8 +58080,21 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:22.114Z",
-  "missing": true
+  "startDate": "2022-09-29",
+  "endDate": "2022-09-29",
+  "startTime": "18:00",
+  "endTime": "21:00",
+  "tzLabel": "ET",
+  "raw": "September 29, 2022 - September 29, 2022 | 6:00 PM - 9:00 PM (ET)",
+  "location": [
+   "Boston Pizza",
+   "725 Rue Gadbois",
+   "Saint-Jean-sur-Richelieu, QC"
+  ],
+  "description": "Event contact: Lyse Desgagnés Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be de",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/reunion-de-lexecutif-du-chapitre-haut-richelieu/",
+  "scrapedAt": "2026-12-14T22:41:48.661Z"
  },
  "8537": {
   "id": 8537,
@@ -58062,8 +58111,24 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:15.846Z",
-  "missing": true
+  "startDate": "2022-11-17",
+  "endDate": "2022-11-17",
+  "startTime": "09:00",
+  "endTime": "16:30",
+  "tzLabel": "ET",
+  "raw": "November 17, 2022 - November 17, 2022 | 9:00 AM - 4:30 PM (ET)",
+  "location": [
+   "Le Centre Sheraton Montreal Hotel",
+   "Le Centre Sheraton Montreal Hotel",
+   "1201 René-Lévesque Blvd W, H3B2L7",
+   "Montreal, QC H3B 2L7, QC"
+  ],
+  "description": "Event contact: Shira Gordon Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be dedu",
+  "links": {
+   "Health Services Group": "https://pipsc.ca/group/health-services-group-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/sh-group-executive-meeting-2/",
+  "scrapedAt": "2026-12-14T22:41:45.847Z"
  },
  "8538": {
   "id": 8538,
@@ -58080,8 +58145,23 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:16.908Z",
-  "missing": true
+  "startDate": "2025-06-12",
+  "endDate": "2025-06-12",
+  "startTime": "09:00",
+  "endTime": "16:30",
+  "tzLabel": "ET",
+  "raw": "June 12, 2025 - June 12, 2025 | 9:00 AM - 4:30 PM (ET)",
+  "location": [
+   "Four Points Sheraton Meadowvale",
+   "Four Points Sheraton Meadowvale",
+   "Mississauga, ON"
+  ],
+  "description": "Event contact: Elizabeth Morin Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be d",
+  "links": {
+   "CFIA - Veterinary Medicine Group": "https://pipsc.ca/group/cfia-veterinary-medicine-group-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/rencontre-du-comite-executif-acia-vm-122-juin-25-en-personne/",
+  "scrapedAt": "2026-12-14T22:41:47.193Z"
  },
  "8542": {
   "id": 8542,
@@ -58096,8 +58176,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:09.537Z",
-  "missing": true
+  "startDate": "2023-11-01",
+  "endDate": "2023-11-01",
+  "startTime": "09:30",
+  "endTime": "11:30",
+  "tzLabel": "ET",
+  "raw": "November 1, 2023 - November 1, 2023 | 9:30 AM - 11:30 AM (ET)",
+  "location": [
+   "Nope",
+   "Nope"
+  ],
+  "description": "Event contact: Caroline Letourneau Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will ",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/transport-canada-quebec-region-consultation-on-nov-1-2023/",
+  "scrapedAt": "2026-12-14T22:41:43.102Z"
  },
  "8544": {
   "id": 8544,
@@ -58114,8 +58206,22 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:10.608Z",
-  "missing": true
+  "startDate": "2025-06-10",
+  "endDate": "2025-06-10",
+  "startTime": "17:00",
+  "endTime": "20:30",
+  "tzLabel": "ET",
+  "raw": "June 10, 2025 - June 10, 2025 | 5:00 PM - 8:30 PM (ET)",
+  "location": [
+   "Sheraton Hotel",
+   "Sheraton Hotel, Ottawa"
+  ],
+  "description": "Event contact: Annie Debe Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deduct",
+  "links": {
+   "Yukon Hospital Corporation Group": "https://pipsc.ca/group/yukon-hospital-corporation-group-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/aga-du-groupe-nureg-2025/",
+  "scrapedAt": "2026-12-14T22:41:44.417Z"
  },
  "8545": {
   "id": 8545,
@@ -58253,8 +58359,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:06.210Z",
-  "missing": true
+  "startDate": "2023-02-28",
+  "endDate": "2023-02-28",
+  "startTime": "14:00",
+  "endTime": "16:00",
+  "tzLabel": "ET",
+  "raw": "February 28, 2023 - February 28, 2023 | 2:00 PM - 4:00 PM (ET)",
+  "location": [
+   "Ottawa",
+   "Ottawa"
+  ],
+  "description": "Event contact: Linda Jubainville Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/aafc-science-and-tech-branch-umcc/",
+  "scrapedAt": "2026-12-14T22:41:39.046Z"
  },
  "8556": {
   "id": 8556,
@@ -58269,8 +58387,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:07.308Z",
-  "missing": true
+  "startDate": "2024-11-27",
+  "endDate": "2024-11-27",
+  "startTime": "13:00",
+  "endTime": "16:00",
+  "tzLabel": "ET",
+  "raw": "November 27, 2024 - November 27, 2024 | 1:00 PM - 4:00 PM (ET)",
+  "location": [
+   "99 Metcalfe St, Ottawa",
+   "Ottawa"
+  ],
+  "description": "Event contact: Edit Maté Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deducte",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/shared-services-canada-national-health-and-safety-policy-committee/",
+  "scrapedAt": "2026-12-14T22:41:40.409Z"
  },
  "8557": {
   "id": 8557,
@@ -58285,8 +58415,22 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:08.426Z",
-  "missing": true
+  "startDate": "2024-11-26",
+  "endDate": "2024-11-29",
+  "startTime": "08:30",
+  "endTime": "16:30",
+  "tzLabel": "ET",
+  "raw": "November 26, 2024 - November 29, 2024 | 8:30 AM - 4:30 PM (ET)",
+  "location": [
+   "FTQ Montréal",
+   "545 Boul Crémazie E",
+   "FTQ Montréal, H2M2V2",
+   "Montréal, QC"
+  ],
+  "description": "Event contact: Lyse Desgagnés Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be de",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/participation-dun-e-rl-a-une-activite-du-fonds-de-solidarite-ftq-26-au-29-novembre-2024/",
+  "scrapedAt": "2026-12-14T22:41:41.744Z"
  },
  "8560": {
   "id": 8560,
@@ -58330,8 +58474,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:57.089Z",
-  "missing": true
+  "startDate": "2023-01-26",
+  "endDate": "2023-01-26",
+  "startTime": "11:00",
+  "endTime": "16:00",
+  "tzLabel": "ET",
+  "raw": "January 26, 2023 - January 26, 2023 | 11:00 AM - 4:00 PM (ET)",
+  "location": [
+   "Ottawa",
+   "Ottawa"
+  ],
+  "description": "Event contact: Linda Jubainville Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/ssc-nlumcc-and-senior-management-meeting/",
+  "scrapedAt": "2026-12-14T22:41:32.254Z"
  },
  "8562": {
   "id": 8562,
@@ -58346,8 +58502,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:58.201Z",
-  "missing": true
+  "startDate": "2025-06-14",
+  "endDate": "2025-06-14",
+  "startTime": "09:00",
+  "endTime": "17:00",
+  "tzLabel": "ET",
+  "raw": "June 14, 2025 - June 14, 2025 | 9:00 AM - 5:00 PM (ET)",
+  "location": [
+   "Lac Leamy, Gatineau, QC",
+   "Gatineau, Quebec"
+  ],
+  "description": "Event contact: Edit Maté Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deducte",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/indigenous-services-canada-sh-group-agm/",
+  "scrapedAt": "2026-12-14T22:41:33.610Z"
  },
  "8566": {
   "id": 8566,
@@ -58362,8 +58530,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:59.328Z",
-  "missing": true
+  "startDate": "2023-10-25",
+  "endDate": "2023-10-25",
+  "startTime": "13:00",
+  "endTime": "14:30",
+  "tzLabel": "ET",
+  "raw": "October 25, 2023 - October 25, 2023 | 1:00 PM - 2:30 PM (ET)",
+  "location": [
+   "AAFC NHCAP Ottawa",
+   "Ottawa"
+  ],
+  "description": "Event contact: Edit Maté Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deducte",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/agriculture-and-agri-food-canada-team-consultation-aafc/",
+  "scrapedAt": "2026-12-14T22:41:35.020Z"
  },
  "8567": {
   "id": 8567,
@@ -58378,8 +58558,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:00.423Z",
-  "missing": true
+  "startDate": "2024-11-14",
+  "endDate": "2024-11-15",
+  "startTime": "09:00",
+  "endTime": "17:00",
+  "tzLabel": "ET",
+  "raw": "November 14, 2024 - November 15, 2024 | 9:00 AM - 5:00 PM (ET)",
+  "location": [
+   "Ottawa",
+   "Ottawa"
+  ],
+  "description": "Event contact: Andrea Lawrie Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be ded",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/travel-authorization-for-witness-c-0110437/",
+  "scrapedAt": "2026-12-14T22:41:36.365Z"
  },
  "8568": {
   "id": 8568,
@@ -58394,8 +58586,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:42:01.486Z",
-  "missing": true
+  "startDate": "2024-01-15",
+  "endDate": "2024-01-15",
+  "startTime": "09:00",
+  "endTime": "16:00",
+  "tzLabel": "ET",
+  "raw": "January 15, 2024 - January 15, 2024 | 9:00 AM - 4:00 PM (ET)",
+  "location": [
+   "200 Kent Street, Ottawa",
+   "Ottawa"
+  ],
+  "description": "Event contact: Edit Maté Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deducte",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/dfo-program-sector-union-management-consultation-committee/",
+  "scrapedAt": "2026-12-14T22:41:37.718Z"
  },
  "8569": {
   "id": 8569,
@@ -58442,8 +58646,17 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:53.231Z",
-  "missing": true
+  "startDate": "2021-12-08",
+  "endDate": "2021-12-08",
+  "startTime": "12:30",
+  "endTime": "13:30",
+  "tzLabel": "ET",
+  "raw": "December 8, 2021 - December 8, 2021 | 12:30 PM - 1:30 PM (ET)",
+  "location": [],
+  "description": "Event contact: Andrea Lawrie Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be ded",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/coats-planning-meeting/",
+  "scrapedAt": "2026-12-14T22:41:30.924Z"
  },
  "8575": {
   "id": 8575,
@@ -58521,8 +58734,22 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:49.790Z",
-  "missing": true
+  "startDate": "2024-10-01",
+  "endDate": "2024-10-02",
+  "startTime": "09:00",
+  "endTime": "16:30",
+  "tzLabel": "ET",
+  "raw": "October 1, 2024 - October 2, 2024 | 9:00 AM - 4:30 PM (ET)",
+  "location": [
+   "AGENCE DU REVENU DU CANADA",
+   "3400 AVENUE JEAN BERAUD",
+   "AGENCE DU REVENU DU CANADA, H3A3G4",
+   "Laval, QC"
+  ],
+  "description": "Event contact: Lyse Desgagnés Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be de",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/campagne-blitz-rl/",
+  "scrapedAt": "2026-12-14T22:41:28.147Z"
  },
  "8582": {
   "id": 8582,
@@ -58540,8 +58767,23 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:50.909Z",
-  "missing": true
+  "startDate": "2022-12-19",
+  "endDate": "2022-12-19",
+  "startTime": "17:00",
+  "endTime": "20:00",
+  "tzLabel": "ET",
+  "raw": "December 19, 2022 - December 19, 2022 | 5:00 PM - 8:00 PM (ET)",
+  "location": [
+   "Moncton",
+   "Moncton"
+  ],
+  "description": "Event contact: Annie Debe Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deduct",
+  "links": {
+   "Applied Science and Patent Examination Group": "https://pipsc.ca/group/applied-science-and-patent-examination-group-en/",
+   "Moncton, NB": "https://pipsc.ca/group/sp-moncton-nb-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/sp-subgroup-moncton-agm/",
+  "scrapedAt": "2026-12-14T22:41:29.594Z"
  },
  "8583": {
   "id": 8583,
@@ -58671,8 +58913,21 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:48.729Z",
-  "missing": true
+  "startDate": "2022-10-14",
+  "endDate": "2022-10-14",
+  "startTime": "09:00",
+  "endTime": "17:00",
+  "tzLabel": "NT",
+  "raw": "October 14, 2022 - October 14, 2022 | 9:00 AM - 5:00 PM (NT)",
+  "location": [
+   "Delta Hotels by Marriott St. John's Conference Centre",
+   "Delta St. John's Conference Centre",
+   "St John's, Newfoundland, NL"
+  ],
+  "description": "Event contact: Liz Burger Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deduct",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/sh-executive-meeting-reunion-de-lexecutif-du-groupe-sh-hybrid/",
+  "scrapedAt": "2026-12-14T22:41:26.745Z"
  },
  "8594": {
   "id": 8594,
@@ -58754,8 +59009,19 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:43.761Z",
-  "missing": true
+  "startDate": "2022-03-10",
+  "endDate": "2022-03-10",
+  "startTime": "13:30",
+  "endTime": "17:00",
+  "tzLabel": "ET",
+  "raw": "March 10, 2022 - March 10, 2022 | 1:30 PM - 5:00 PM (ET)",
+  "location": [],
+  "description": "Event contact: Linda Rochefort Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be d",
+  "links": {
+   "Information Technology (IT)": "https://pipsc.ca/group/information-technology-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/it-mobilization-meeting-with-the-sgp/",
+  "scrapedAt": "2026-12-14T22:41:25.433Z"
  },
  "8600": {
   "id": 8600,
@@ -58773,8 +59039,9 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:37.450Z",
-  "missing": true
+  "scrapedAt": "2026-12-14T22:41:22.367Z",
+  "missing": true,
+  "missingSince": "2026-07-14T15:41:37.450Z"
  },
  "8601": {
   "id": 8601,
@@ -58857,8 +59124,9 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:41.205Z",
-  "missing": true
+  "scrapedAt": "2026-12-14T22:41:23.810Z",
+  "missing": true,
+  "missingSince": "2026-07-14T15:41:41.205Z"
  },
  "8607": {
   "id": 8607,
@@ -58933,8 +59201,9 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:36.331Z",
-  "missing": true
+  "scrapedAt": "2026-12-14T22:41:20.944Z",
+  "missing": true,
+  "missingSince": "2026-07-14T15:41:36.331Z"
  },
  "8614": {
   "id": 8614,
@@ -58984,8 +59253,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:30.514Z",
-  "missing": true
+  "startDate": "2023-04-12",
+  "endDate": "2023-04-12",
+  "startTime": "13:00",
+  "endTime": "16:30",
+  "tzLabel": "ET",
+  "raw": "April 12, 2023 - April 12, 2023 | 1:00 PM - 4:30 PM (ET)",
+  "location": [
+   "Ottawa",
+   "Ottawa"
+  ],
+  "description": "Event contact: Linda Jubainville Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/dfo-national-union-management-consultation-committee-comite-national-de-consultation-patronale-syndicale-mpoe/",
+  "scrapedAt": "2026-12-14T22:41:16.882Z"
  },
  "8617": {
   "id": 8617,
@@ -59000,8 +59281,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:31.574Z",
-  "missing": true
+  "startDate": "2024-02-28",
+  "endDate": "2024-02-28",
+  "startTime": "13:00",
+  "endTime": "16:00",
+  "tzLabel": "ET",
+  "raw": "February 28, 2024 - February 28, 2024 | 1:00 PM - 4:00 PM (ET)",
+  "location": [
+   "99 Metcalfe St, Ottawa",
+   "Ottawa"
+  ],
+  "description": "Event contact: Edit Maté Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deducte",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/shared-services-canada-national-health-and-safety-policy-committee-2/",
+  "scrapedAt": "2026-12-14T22:41:18.316Z"
  },
  "8619": {
   "id": 8619,
@@ -59016,8 +59309,22 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:32.635Z",
-  "missing": true
+  "startDate": "2023-11-21",
+  "endDate": "2023-11-21",
+  "startTime": "11:30",
+  "endTime": "13:30",
+  "tzLabel": "ET",
+  "raw": "November 21, 2023 - November 21, 2023 | 11:30 AM - 1:30 PM (ET)",
+  "location": [
+   "LE RASCAL",
+   "5050 Bd Wilfrid-Hamel",
+   "Le Rascal retaurant, G2E5X5",
+   "MONTREAL, QC"
+  ],
+  "description": "Event contact: Lyse Desgagnés Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be de",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/session-dinformation-pour-pour-les-employes-de-valcartier-rddc-esdc-nrcan/",
+  "scrapedAt": "2026-12-14T22:41:19.705Z"
  },
  "8620": {
   "id": 8620,
@@ -59270,8 +59577,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:21.987Z",
-  "missing": true
+  "startDate": "2024-09-19",
+  "endDate": "2024-09-19",
+  "startTime": "09:00",
+  "endTime": "17:00",
+  "tzLabel": "ET",
+  "raw": "September 19, 2024 - September 19, 2024 | 9:00 AM - 5:00 PM (ET)",
+  "location": [
+   "Sydney, NS",
+   "Sydney, NS"
+  ],
+  "description": "Event contact: Edit Maté Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deducte",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/peches-et-oceans-canada-comite-consultatif-de-gestion-du-syndicat-du-college-de-la-garde-cotiere-canadienne/",
+  "scrapedAt": "2026-12-14T22:41:15.592Z"
  },
  "8640": {
   "id": 8640,
@@ -59286,8 +59605,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:14.990Z",
-  "missing": true
+  "startDate": "2024-02-29",
+  "endDate": "2024-02-29",
+  "startTime": "09:00",
+  "endTime": "17:00",
+  "tzLabel": "ET",
+  "raw": "February 29, 2024 - February 29, 2024 | 9:00 AM - 5:00 PM (ET)",
+  "location": [
+   "Delta Hotel",
+   "Delta Ottawa"
+  ],
+  "description": "Event contact: Caroline Letourneau Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will ",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/esdc-iitb-numcc-february-29-2024/",
+  "scrapedAt": "2026-12-14T22:41:12.729Z"
  },
  "8641": {
   "id": 8641,
@@ -59304,8 +59635,23 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:16.051Z",
-  "missing": true
+  "startDate": "2023-10-20",
+  "endDate": "2023-10-20",
+  "startTime": "09:00",
+  "endTime": "16:00",
+  "tzLabel": "ET",
+  "raw": "October 20, 2023 - October 20, 2023 | 9:00 AM - 4:00 PM (ET)",
+  "location": [
+   "PIPSC Conference Centre",
+   "250 Tremblay Rd",
+   "Ottawa, ON"
+  ],
+  "description": "Event contact: Elizabeth Morin Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be d",
+  "links": {
+   "Engineering, Architecture and Land Survey Group": "https://pipsc.ca/group/engineering-architecture-and-land-survey-group-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/nr-executive-committee-meeting-6-hybrid-rencontre-du-comite-executif-6-hybrid/",
+  "scrapedAt": "2026-12-14T22:41:14.290Z"
  },
  "8644": {
   "id": 8644,
@@ -59383,8 +59729,22 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:11.433Z",
-  "missing": true
+  "startDate": "2024-10-01",
+  "endDate": "2024-10-02",
+  "startTime": "08:30",
+  "endTime": "17:00",
+  "tzLabel": "ET",
+  "raw": "October 1, 2024 - October 2, 2024 | 8:30 AM - 5:00 PM (ET)",
+  "location": [
+   "AGENCE DU REVENU DU CANADA",
+   "3400 AVENUE JEAN BERAUD",
+   "AGENCE DU REVENU DU CANADA (LAVAL), H7T2Z2",
+   "Laval, QC"
+  ],
+  "description": "Event contact: Lyse Desgagnés Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be de",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/rl-a-une-activite-du-fonds-de-solidarite-ftq-1-2-oct-2024/",
+  "scrapedAt": "2026-12-14T22:41:10.052Z"
  },
  "8650": {
   "id": 8650,
@@ -59401,8 +59761,23 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:12.535Z",
-  "missing": true
+  "startDate": "2022-03-21",
+  "endDate": "2022-03-21",
+  "startTime": "18:00",
+  "endTime": "20:00",
+  "tzLabel": "ET",
+  "raw": "March 21, 2022 - March 21, 2022 | 6:00 PM - 8:00 PM (ET)",
+  "location": [
+   "Lion's Hall",
+   "Lion's Hall",
+   "Petawawa, ON"
+  ],
+  "description": "Event contact: Natalie Belanger Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be ",
+  "links": {
+   "Chalk River Professional Employees Group": "https://pipsc.ca/group/chalk-river-professional-employees-group-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/crpeg-ratification-info-session/",
+  "scrapedAt": "2026-12-14T22:41:11.429Z"
  },
  "8651": {
   "id": 8651,
@@ -59556,8 +59931,17 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:05.396Z",
-  "missing": true
+  "startDate": "2022-02-18",
+  "endDate": "2022-02-18",
+  "startTime": "10:00",
+  "endTime": "12:00",
+  "tzLabel": "ET",
+  "raw": "February 18, 2022 - February 18, 2022 | 10:00 AM - 12:00 PM (ET)",
+  "location": [],
+  "description": "Event contact: Julie Gagnon Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be dedu",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/elections-committee-meeting-15/",
+  "scrapedAt": "2026-12-14T22:41:07.283Z"
  },
  "8660": {
   "id": 8660,
@@ -59574,8 +59958,19 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:06.447Z",
-  "missing": true
+  "startDate": "2023-06-14",
+  "endDate": "2023-06-14",
+  "startTime": "09:00",
+  "endTime": "10:30",
+  "tzLabel": "ET",
+  "raw": "June 14, 2023 - June 14, 2023 | 9:00 AM - 10:30 AM (ET)",
+  "location": [],
+  "description": "Event contact: Annie Debe Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deduct",
+  "links": {
+   "Applied Science and Patent Examination Group": "https://pipsc.ca/group/applied-science-and-patent-examination-group-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/",
+  "scrapedAt": "2026-12-14T22:41:08.747Z"
  },
  "8664": {
   "id": 8664,
@@ -59676,8 +60071,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:41:03.076Z",
-  "missing": true
+  "startDate": "2025-01-16",
+  "endDate": "2025-01-16",
+  "startTime": "09:00",
+  "endTime": "16:30",
+  "tzLabel": "ET",
+  "raw": "January 16, 2025 - January 16, 2025 | 9:00 AM - 4:30 PM (ET)",
+  "location": [
+   "Sydney, Nova Scotia",
+   "Sydney, Nova Scotia"
+  ],
+  "description": "Event contact: Edit Maté Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deducte",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/dfo-canadian-coast-guard-college-union-management-consultation/",
+  "scrapedAt": "2026-12-14T22:41:05.968Z"
  },
  "8672": {
   "id": 8672,
@@ -59781,8 +60188,17 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:40:54.900Z",
-  "missing": true
+  "startDate": "2024-02-23",
+  "endDate": "2024-02-23",
+  "startTime": "10:00",
+  "endTime": "12:00",
+  "tzLabel": "ET",
+  "raw": "February 23, 2024 - February 23, 2024 | 10:00 AM - 12:00 PM (ET)",
+  "location": [],
+  "description": "Event contact: Natalie Belanger Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be ",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/afs-regional-consultation/",
+  "scrapedAt": "2026-12-14T22:41:01.931Z"
  },
  "8679": {
   "id": 8679,
@@ -59797,8 +60213,17 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:40:56.000Z",
-  "missing": true
+  "startDate": "2023-03-10",
+  "endDate": "2023-03-10",
+  "startTime": "09:30",
+  "endTime": "15:30",
+  "tzLabel": "ET",
+  "raw": "March 10, 2023 - March 10, 2023 | 9:30 AM - 3:30 PM (ET)",
+  "location": [],
+  "description": "Event contact: Lyse Desgagnés Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be de",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/rencontre-comite-des-jeunes-ftq-10-mars-2023/",
+  "scrapedAt": "2026-12-14T22:41:03.282Z"
  },
  "8681": {
   "id": 8681,
@@ -59815,8 +60240,19 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:40:57.061Z",
-  "missing": true
+  "startDate": "2022-08-02",
+  "endDate": "2022-08-02",
+  "startTime": "13:00",
+  "endTime": "15:00",
+  "tzLabel": "ET",
+  "raw": "August 2, 2022 - August 2, 2022 | 1:00 PM - 3:00 PM (ET)",
+  "location": [],
+  "description": "Event contact: Marielle Nadon Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be de",
+  "links": {
+   "Not applicable": "https://pipsc.ca/group/not-applicable-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/national-organizing-committee-meeting-virtual/",
+  "scrapedAt": "2026-12-14T22:41:04.636Z"
  },
  "8684": {
   "id": 8684,
@@ -59925,8 +60361,21 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:40:48.372Z",
-  "missing": true
+  "startDate": "2025-06-18",
+  "endDate": "2025-06-18",
+  "startTime": "13:00",
+  "endTime": "17:00",
+  "tzLabel": "ET",
+  "raw": "June 18, 2025 - June 18, 2025 | 1:00 PM - 5:00 PM (ET)",
+  "location": [
+   "Michele Demers Conference Centre (PIPSC National Office)",
+   "250 Tremblay Road",
+   "Ottawa, ON"
+  ],
+  "description": "Event contact: Erica-Martine Jean Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will b",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/reunion-du-comite-consultatif-scientifique-du-sbc-du-18-juin-2025/",
+  "scrapedAt": "2026-12-14T22:41:00.611Z"
  },
  "8692": {
   "id": 8692,
@@ -60002,8 +60451,20 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-07-14T15:40:45.915Z",
-  "missing": true
+  "startDate": "2024-02-10",
+  "endDate": "2024-02-10",
+  "startTime": "09:00",
+  "endTime": "16:00",
+  "tzLabel": "ET",
+  "raw": "February 10, 2024 - February 10, 2024 | 9:00 AM - 4:00 PM (ET)",
+  "location": [
+   "Delta Hotel",
+   "Delta Ottawa"
+  ],
+  "description": "Event contact: Caroline Letourneau Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will ",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/csc-consultation-team-meeting-feb-10-2024/",
+  "scrapedAt": "2026-12-14T22:40:59.247Z"
  },
  "8698": {
   "id": 8698,
@@ -100418,7 +100879,7 @@
   "link": "https://pipsc.ca/events/board-of-directors-meeting-19/",
   "title": "Board of Directors Meeting",
   "published": "2026-04-07T18:04:21",
-  "modified": "2026-12-09T15:18:21",
+  "modified": "2026-12-14T17:02:21",
   "taxonomies": {
    "region": [],
    "group": [],
@@ -100439,7 +100900,7 @@
   "description": "Event contact: Julie Gagnon Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be dedu",
   "links": {},
   "frLink": "https://pipsc.ca/fr/events/reunion-du-conseil-dadministration-14/",
-  "scrapedAt": "2026-12-09T18:58:09.526Z"
+  "scrapedAt": "2026-12-14T22:40:48.340Z"
  },
  "71837": {
   "id": 71837,
@@ -123482,7 +123943,7 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-12-13T19:56:48.567Z",
+  "scrapedAt": "2026-12-14T22:40:56.343Z",
   "missing": true,
   "missingSince": "2026-12-02T07:17:43.995Z"
  },
@@ -124590,7 +125051,7 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-12-13T19:56:50.050Z",
+  "scrapedAt": "2026-12-14T22:40:57.767Z",
   "missing": true,
   "missingSince": "2026-12-02T07:17:41.126Z"
  },
@@ -134470,7 +134931,7 @@
    "Ottawa South, NCR": "https://pipsc.ca/region/ncr-ottawa-south-ncr-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/la-section-dottawa-sud-presente-le-film-avengers-doomsday-avec-une-seance-dinformation-le-dimanche-20-decembre-2026/",
-  "scrapedAt": "2026-12-06T23:23:13.755Z"
+  "scrapedAt": "2026-12-14T22:40:52.385Z"
  },
  "87749": {
   "id": 87749,
@@ -134577,7 +135038,7 @@
   "link": "https://pipsc.ca/events/national-gallery-of-cda-bargaining-preparation-meeting-nov-16-26-in-person/",
   "title": "NGC Bargaining Preparation Meeting (In person)",
   "published": "2026-10-09T11:30:21",
-  "modified": "2026-11-13T18:44:21",
+  "modified": "2026-12-14T22:01:21",
   "taxonomies": {
    "region": [],
    "group": [
@@ -134602,7 +135063,7 @@
    "National Gallery of Canada Group": "https://pipsc.ca/group/national-gallery-of-canada-group-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/rencontre-pour-la-preparation-a-la-negociation-ngc-16-nov-26-en-personne/",
-  "scrapedAt": "2026-12-11T22:00:06.279Z"
+  "scrapedAt": "2026-12-14T22:40:40.656Z"
  },
  "87782": {
   "id": 87782,
@@ -137502,7 +137963,7 @@
    "NCR, DND": "https://pipsc.ca/group/nr-ncr-dnd-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/soiree-de-quilles-de-la-section-mdn-dottawa-gatineau/",
-  "scrapedAt": "2026-12-07T17:00:21.248Z"
+  "scrapedAt": "2026-12-14T22:40:53.746Z"
  },
  "90084": {
   "id": 90084,
@@ -138782,7 +139243,7 @@
   "link": "https://pipsc.ca/events/special-board-of-directors-meeting-12/",
   "title": "Special Board of Directors Meeting",
   "published": "2026-12-02T15:49:22",
-  "modified": "2026-12-11T17:01:23",
+  "modified": "2026-12-14T19:50:21",
   "taxonomies": {
    "region": [],
    "group": [],
@@ -138803,7 +139264,7 @@
   "description": "Event contact: Julie Gagnon Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be dedu",
   "links": {},
   "frLink": "https://pipsc.ca/fr/events/reunion-extraordinaire-du-conseil-dadministration-9/",
-  "scrapedAt": "2026-12-11T21:58:41.189Z"
+  "scrapedAt": "2026-12-14T22:40:44.757Z"
  },
  "91036": {
   "id": 91036,
@@ -138964,7 +139425,7 @@
   "link": "https://pipsc.ca/events/house-of-commons-bargaining-prep-dec-14-2026-virtual/",
   "title": "House Of Commons Bargaining prep – Dec 14, 2026 (virtual)",
   "published": "2026-12-03T12:54:23",
-  "modified": "2026-12-03T20:04:21",
+  "modified": "2026-12-14T21:01:26",
   "taxonomies": {
    "region": [],
    "group": [
@@ -138985,15 +139446,15 @@
    "House of Commons Procedural Clerks, Analysis and Reference Group": "https://pipsc.ca/group/house-of-commons-procedural-clerks-analysis-and-reference-group-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/prep-aux-negociations-chambre-des-communes-14-dec-2026-en-ligne/",
-  "scrapedAt": "2026-12-11T22:00:54.354Z"
+  "scrapedAt": "2026-12-14T22:40:41.998Z"
  },
  "91093": {
   "id": 91093,
   "slug": "it-2027-annual-general-meeting-may-29-27-in-person",
   "link": "https://pipsc.ca/events/it-2027-annual-general-meeting-may-29-27-in-person/",
-  "title": "IT 2027 Annual General Meeting May 29/27 (In Person)",
+  "title": "IT 2027 Annual General Meeting (In Person)",
   "published": "2026-12-03T13:32:21",
-  "modified": "2026-12-08T20:26:26",
+  "modified": "2026-12-14T16:07:21",
   "taxonomies": {
    "region": [],
    "group": [],
@@ -139007,13 +139468,14 @@
   "tzLabel": "ET",
   "raw": "May 29, 2027 - May 29, 2027 | 9:00 AM - 5:00 PM (ET)",
   "location": [
+   "Delta Ottawa City Centre",
    "101 Lyon St.",
-   "Ottawa"
+   "Ottawa, ON"
   ],
-  "description": "Event contact: None None Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deducte",
+  "description": "Event contact: Elizabeth Morin Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be d",
   "links": {},
   "frLink": "https://pipsc.ca/fr/events/assemblee-generale-annuelle-2027-du-groupe-ti-29-mai-27-en-personne/",
-  "scrapedAt": "2026-12-09T02:37:30.537Z"
+  "scrapedAt": "2026-12-14T22:40:49.669Z"
  },
  "91096": {
   "id": 91096,
@@ -139046,7 +139508,7 @@
    "NRC - Research Officers and Research Council Officers Group": "https://pipsc.ca/group/nrc-research-officers-and-research-council-officers-group-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/rencontre-pour-la-preparation-a-la-negociation-et-negociation-avec-lemployeur-9-11-mars-26-en-personne/",
-  "scrapedAt": "2026-12-07T17:00:22.680Z"
+  "scrapedAt": "2026-12-14T22:40:55.091Z"
  },
  "91099": {
   "id": 91099,
@@ -139600,24 +140062,24 @@
   "link": "https://pipsc.ca/events/dnd-umcc-real-estate-operation/",
   "title": "DND UMCC Real Estate Operation",
   "published": "2026-12-10T15:26:23",
-  "modified": "2026-12-10T15:26:23",
+  "modified": "2026-12-14T20:20:21",
   "taxonomies": {
    "region": [],
    "group": [],
    "employer": [],
    "chapter": []
   },
-  "startDate": "2027-01-09",
-  "endDate": "2027-01-09",
-  "startTime": "08:00",
-  "endTime": "08:30",
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-02",
+  "startTime": "09:00",
+  "endTime": "17:00",
   "tzLabel": "ET",
-  "raw": "January 9, 2027 - January 9, 2027 | 8:00 AM - 8:30 AM (ET)",
+  "raw": "December 1, 2026 - December 2, 2026 | 9:00 AM - 5:00 PM (ET)",
   "location": [],
-  "description": "Event contact: None None Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deducte",
+  "description": "Event contact: Andrea Lawrie Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be ded",
   "links": {},
   "frLink": "https://pipsc.ca/fr/events/mdn-reunion-de-consultation-uoi-unites-des-operations-immobilieres-quebec/",
-  "scrapedAt": "2026-12-10T20:53:57.910Z"
+  "scrapedAt": "2026-12-14T22:40:43.402Z"
  },
  "91410": {
   "id": 91410,
@@ -139625,7 +140087,7 @@
   "link": "https://pipsc.ca/events/atlantic-basic-steward-training-5/",
   "title": "Atlantic Basic Steward Training",
   "published": "2026-12-10T15:28:23",
-  "modified": "2026-12-10T19:52:21",
+  "modified": "2026-12-14T17:55:21",
   "taxonomies": {
    "region": [
     475
@@ -139641,15 +140103,16 @@
   "tzLabel": "AT",
   "raw": "February 18, 2027 - February 20, 2027 | 1:00 PM - 5:00 PM (AT)",
   "location": [
+   "Delta Dartmouth",
    "240 Brownlow Avenue",
-   "Dartmouth"
+   "Dartmouth, NS"
   ],
-  "description": "Event contact: None None Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be deducte",
+  "description": "Event contact: Natasha Cabot Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be ded",
   "links": {
    "Atlantic Region": "https://pipsc.ca/region/atlantic-region-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/formation-de-base-des-delegue%c2%b7es-syndicaux-de-latlantique/",
-  "scrapedAt": "2026-12-10T20:53:50.600Z"
+  "scrapedAt": "2026-12-14T22:40:47.040Z"
  },
  "91447": {
   "id": 91447,
@@ -139715,5 +140178,67 @@
   },
   "frLink": "https://pipsc.ca/fr/events/rencontre-du-comite-executif-acia-vm-26-fev-26-hybride/",
   "scrapedAt": "2026-12-11T21:58:44.390Z"
+ },
+ "91509": {
+  "id": 91509,
+  "slug": "pipsc-st-johns-branch-agm-2027",
+  "link": "https://pipsc.ca/events/pipsc-st-johns-branch-agm-2027/",
+  "title": "PIPSC St. John’s Branch AGM 2027",
+  "published": "2026-12-14T15:34:46",
+  "modified": "2026-12-14T15:36:15",
+  "taxonomies": {
+   "region": [
+    1645
+   ],
+   "group": [],
+   "employer": [],
+   "chapter": []
+  },
+  "startDate": "2027-02-02",
+  "endDate": "2027-02-02",
+  "startTime": "18:00",
+  "endTime": "20:00",
+  "tzLabel": "NT",
+  "raw": "February 2, 2027 - February 2, 2027 | 6:00 PM - 8:00 PM (NT)",
+  "location": [
+   "Re-max Center (upstairs)",
+   "135 Mayor Avenue",
+   "St. John's"
+  ],
+  "description": "The St. John’s Branch invites its members to the Annual General Meeting. DATE: Tuesday, February 2nd, 2027 at 6pm LOCATION: Re-max Center (upstairs) – 135 Mayor Ave, St. John’s GUEST SPEAKER: Sean O’Reilly, PIPSC President & Mark Bellefleur, Atlantic Regional Director ELECTIONS: Positions up for election are: President – 2-year term Treasurer – 2-year term Members at Large – four for 2-year term Member at Large – one for 1-year term Please RSVP to the Branch Secretary (Christine LeDrew) at stjohns_branch@pipsc.ca by Tuesday, January 26, 2027. Food and beverages will be provided. If you have any dietary restrictions please include in your RSVP. Agenda 6 p.m. – Call to OrderOpening RemarksApproval of AgendaReview and Approve Minutes from the 2025 AGMBusiness Arising from the MinutesPresident’s ReportFinancial Report and BudgetMotions by the MembersElectionsPresidentTreasurerMembers at Large Guest Speakers Adjournment",
+  "links": {
+   "St. John's, NL": "https://pipsc.ca/region/atl-st-johns-nl-en/"
+  },
+  "frLink": "https://pipsc.ca/fr/events/aga-2027-de-la-section-de-st-johns-de-lipfpc/",
+  "scrapedAt": "2026-12-14T22:40:50.970Z"
+ },
+ "91559": {
+  "id": 91559,
+  "slug": "regional-directors-meeting-12",
+  "link": "https://pipsc.ca/events/regional-directors-meeting-12/",
+  "title": "Regional Director’s Meeting",
+  "published": "2026-12-14T16:30:24",
+  "modified": "2026-12-14T19:44:21",
+  "taxonomies": {
+   "region": [],
+   "group": [],
+   "employer": [],
+   "chapter": []
+  },
+  "startDate": "2027-02-17",
+  "endDate": "2027-02-17",
+  "startTime": "09:00",
+  "endTime": "17:00",
+  "tzLabel": "ET",
+  "raw": "February 17, 2027 - February 17, 2027 | 9:00 AM - 5:00 PM (ET)",
+  "location": [
+   "Le Centre Sheraton Montreal Hotel",
+   "1201 Boulevard Rene-Levesque West",
+   "Montréal"
+  ],
+  "description": "Event contact: Linda Gauthier Local Members Please click on the link within the email invitation sent by the staff resource to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. For more information on how to use Concur Expense, view the Concur Expense FAQs and how-to guides. Out-of-Town Members Please click on the link within the email invitation that was sent by the staff resource and complete the event registration form to confirm whether or not you will be attending. Please advise the staff resource if you have any special requests in your event registration form. If you require a cash advance, please submit a request through Concur Expense. To book your flight please click on the ‘Go to Concur’ link that is shown after you complete the event registration form. * For train tickets only, call BCD at 1-866-768-7624 and indicate the meeting name, dates and location. For more information on Concur Travel, view the Concur Travel FAQs and training guides. For more information on Concur Expense, view the Concur Expense FAQs and how-to guides. Important Information All claims for expenses should be submitted for reimbursement through Concur Expense within 90 days after the date the expenses were incurred. If the claim is not received within this timeframe, 10% of the adjusted approved amount claimed will be de",
+  "links": {},
+  "frLink": "https://pipsc.ca/fr/events/reunion-des-directrices-et-directeurs-regionaux-6/",
+  "scrapedAt": "2026-12-14T22:40:45.556Z"
  }
 }
