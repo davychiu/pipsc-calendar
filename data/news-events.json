@@ -10983,5 +10983,34 @@
   "description": "The Saint John NB SH Sub-Group is hosting a Christmas Social on December 17, 2026, at 5:00 p.m. You are warmly invited to join us at The Mars Hotel for an evening of holiday cheer, great company, and festive fun. Event Details Date: December 17, 2026Time: 5:00 p.m.Location: The Mars Hotel, 60 Water Street, Saint John, NB RSVP: Please confirm your attendance by December 15, 2026, by contacting Jessica Theriault at Jessica.Theriault@pipsc.ca. We hope you can join us as we celebrate the holiday season together. We look forward to seeing you there!",
   "source": "news",
   "scrapedAt": "2026-12-04T23:55:27.477Z"
+ },
+ "91535": {
+  "id": 91535,
+  "slug": "dnd-ncr-ottawa-gatineau-branch-2026-agm",
+  "link": "https://pipsc.ca/dnd-ncr-ottawa-gatineau-branch-2026-agm/",
+  "title": "DND NCR Ottawa/Gatineau Branch 2026 AGM",
+  "published": "2026-12-21T13:53:43",
+  "modified": "2026-12-21T14:05:17",
+  "taxonomies": {
+   "region": [
+    441,
+    92
+   ],
+   "group": [],
+   "employer": [],
+   "chapter": []
+  },
+  "startDate": "2027-02-01",
+  "endDate": "2027-02-01",
+  "startTime": "18:30",
+  "endTime": null,
+  "tzLabel": "ET",
+  "localTimes": true,
+  "location": [
+   "Ottawa Conference and Event Centre, 200 Coventry Road, Ottawa, ON, K1K 4S3"
+  ],
+  "description": "Who: All PIPSC members who are part of the DND NCR Ottawa/Gatineau Branch who work in the Ottawa/Gatineau area (excluding CFB Petawawa) are invited to attend this 2026 Annual General Meeting. Date: Monday, February 1, 2027 Meeting Start Time: 18:30 ET (doors open at 18:00 hrs for sign-in and seating). A buffet dinner will be served. Venue: Ottawa Conference and Event Centre, 200 Coventry Road, Ottawa, ON, K1K 4S3 Parking: Free underground parking is available at the conference centre. Note: Parking in the outdoor stadium lot may result in a parking ticket at your own expense. Registration is required — space is limited and will fill quickly. Complete the registration form found here: Form E-transfer $5.00 to DNDBRANCHAGM@gmail.com (Your e-transfer must be sent within 24 hours of your registration form submission. Otherwise, you will not be registered.) Please ensure the name on your registration exactly matches the name on your bank account used for the e-transfer. This $5.00 fee will be refunded at the meeting to members who register and attend. Cancellations before the registration deadline will be refunded. Registration deadline: January 15, 2027, at 5:00 PM EST (two weeks before the AGM). Registration and e-transfer payment must be received by this date to reserve your spot. Questions: please contact Angelo Guglielmo at: AGuglielmo@pipsc.ca We look forward to seeing you, Angelo Guglielmo On behalf of the entire DND Ottawa-Gatineau Branch Executive",
+  "source": "news",
+  "scrapedAt": "2026-12-21T23:34:37.602Z"
  }
 }
