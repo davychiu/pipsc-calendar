@@ -16843,7 +16843,7 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-12-26T11:42:51.534Z",
+  "scrapedAt": "2026-12-26T20:54:39.736Z",
   "missing": true,
   "missingSince": "2026-12-19T10:47:08.152Z"
  },
@@ -104573,7 +104573,7 @@
    "Ontario and Nunavut Region": "https://pipsc.ca/region/ontario-and-nunavut-region-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/ecole-de-travail-de-mai-de-lontario-et-du-nunavut-formation-avancee-de-delegues-syndicaux/",
-  "scrapedAt": "2026-12-19T20:16:03.951Z"
+  "scrapedAt": "2026-12-26T20:54:36.363Z"
  },
  "73145": {
   "id": 73145,
@@ -129055,7 +129055,7 @@
    "Ontario and Nunavut Region": "https://pipsc.ca/region/ontario-and-nunavut-region-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/conseil-des-delegues-de-la-region-de-lontario-et-du-nunavut/",
-  "scrapedAt": "2026-12-19T20:16:02.484Z"
+  "scrapedAt": "2026-12-26T20:54:37.150Z"
  },
  "79600": {
   "id": 79600,
@@ -140110,7 +140110,7 @@
    "University of Ottawa Information Technology Professional Group": "https://pipsc.ca/group/university-of-ottawa-information-technology-professional-group-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/reunion-de-negociation-du-groupe-uoitp-13-janvier-2027-en-personne/",
-  "scrapedAt": "2026-12-19T20:16:05.307Z"
+  "scrapedAt": "2026-12-26T20:54:38.499Z"
  },
  "90157": {
   "id": 90157,
@@ -140151,7 +140151,7 @@
   "link": "https://pipsc.ca/events/uoitp-bargaining-meeting-w-the-employer-jan-18-19-2027-in-person/",
   "title": "UOITP Bargaining Meeting w the Employer – Jan 19 2027 (In-Person)",
   "published": "2026-11-17T13:08:22",
-  "modified": "2026-12-22T21:29:21",
+  "modified": "2026-12-26T12:37:27",
   "taxonomies": {
    "region": [],
    "group": [
@@ -140176,7 +140176,7 @@
    "University of Ottawa Information Technology Professional Group": "https://pipsc.ca/group/university-of-ottawa-information-technology-professional-group-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/negociations-entre-le-groupe-uoitp-et-lemployeur-18-19-janvier-2027-en-personne/",
-  "scrapedAt": "2026-12-22T21:58:07.982Z"
+  "scrapedAt": "2026-12-26T20:54:32.770Z"
  },
  "90166": {
   "id": 90166,
@@ -141216,7 +141216,7 @@
   "link": "https://pipsc.ca/events/nrc-ro-rco-barg-prep-and-barg-with-employer-meeting-march-9-11-26-in-person/",
   "title": "NRC-RO/RCO Barg Prep and Barg with Employer Meeting (In Person)",
   "published": "2026-12-03T14:00:21",
-  "modified": "2026-12-21T19:14:21",
+  "modified": "2026-12-26T14:35:27",
   "taxonomies": {
    "region": [],
    "group": [
@@ -141241,7 +141241,7 @@
    "NRC - Research Officers and Research Council Officers Group": "https://pipsc.ca/group/nrc-research-officers-and-research-council-officers-group-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/rencontre-pour-la-preparation-a-la-negociation-et-negociation-avec-lemployeur-9-11-mars-26-en-personne/",
-  "scrapedAt": "2026-12-21T23:34:47.575Z"
+  "scrapedAt": "2026-12-26T20:54:31.321Z"
  },
  "91099": {
   "id": 91099,
@@ -141451,7 +141451,7 @@
   "link": "https://pipsc.ca/events/crpeg-prep-bargaining-w-employer-2/",
   "title": "CRPEG Prep & Bargaining w/employer",
   "published": "2026-12-03T19:04:21",
-  "modified": "2026-12-22T15:31:25",
+  "modified": "2026-12-26T12:37:27",
   "taxonomies": {
    "region": [],
    "group": [
@@ -141476,7 +141476,7 @@
    "Chalk River Professional Employees Group": "https://pipsc.ca/group/chalk-river-professional-employees-group-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/preparation-negos-avec-lemployeur-gepcr/",
-  "scrapedAt": "2026-12-22T21:58:13.249Z"
+  "scrapedAt": "2026-12-26T20:54:34.119Z"
  },
  "91160": {
   "id": 91160,
@@ -141863,7 +141863,7 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-12-26T11:42:53.105Z",
+  "scrapedAt": "2026-12-26T20:54:41.231Z",
   "missing": true,
   "missingSince": "2026-12-17T21:14:45.446Z"
  },
@@ -142041,7 +142041,7 @@
    "employer": [],
    "chapter": []
   },
-  "scrapedAt": "2026-12-26T11:42:54.671Z",
+  "scrapedAt": "2026-12-26T20:54:42.702Z",
   "missing": true,
   "missingSince": "2026-12-24T12:28:39.428Z"
  },
@@ -142448,7 +142448,7 @@
   "link": "https://pipsc.ca/events/navcan-bargaining-meeting-with-the-employer-in-person-january/",
   "title": "NAVCAN Bargaining Meeting with the Employer- (In-Person)- January",
   "published": "2026-12-22T18:35:21",
-  "modified": "2026-12-24T14:40:21",
+  "modified": "2026-12-26T12:37:27",
   "taxonomies": {
    "region": [],
    "group": [
@@ -142473,7 +142473,7 @@
    "NAV CANADA - Professional Employees Group": "https://pipsc.ca/group/nav-canada-professional-employees-group-en/"
   },
   "frLink": "https://pipsc.ca/fr/events/reunion-de-negociation-entre-navcan-et-lemployeur-en-presentiel-janv/",
-  "scrapedAt": "2026-12-24T21:59:24.678Z"
+  "scrapedAt": "2026-12-26T20:54:34.912Z"
  },
  "91915": {
   "id": 91915,
